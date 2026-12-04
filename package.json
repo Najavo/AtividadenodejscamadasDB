@@ -1,0 +1,21 @@
+{
+  "name": "roteiro-diario",
+  "version": "1.0.0",
+  "description": "",
+  "main": "tamagochi.js",
+  "scripts": {
+    "dev": "nodemon tamagochi.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "5.3.0",
+    "mysql2": "^3.26.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
